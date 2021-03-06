@@ -60,7 +60,9 @@ Open a command box and change into the Mud-Py/mud_py/ folder.
 
 Execute the following commands:
 `python manage.py migrate`
-`python manage.py createsuperuser` (Follow the onscreen prompts to create a superuser account in Mud-Py.]
+
+`python manage.py createsuperuser` (Follow the onscreen prompts to create a superuser account in Mud-Py.)
+
 `python manage.py runserver`
 
 If everything worked properly, you should be able to open the [Mud-Py page in your browser.](http://127.0.0.1:8000/admin/) (Click the Mud-Py link.)
